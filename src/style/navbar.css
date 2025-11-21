@@ -1,0 +1,14 @@
+.nav {
+    background: #ff6f00;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-weight: bold;
+}
+.cart-box { cursor: pointer; }
+.logo, .cart-box {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}

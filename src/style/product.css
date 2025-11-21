@@ -1,0 +1,25 @@
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    background: #fff;
+}
+.card img {
+    height: 130px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.rating { color: #ff9800; font-weight: bold; }
+.card button {
+    padding: 6px;
+    background: #ff9800;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 5px;
+}
